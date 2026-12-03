@@ -76,7 +76,7 @@ Bisher ist alles noch ganz in Ordnung. Das Team harmoniert bisher ganz gut, jede
 In unserem Team arbeiten wir mit Azure DevOps. Der Aufbau ist aber ziemlich ähnlich. In meinem Unternehmen wird weniger mit Branches gearbeitet, ich kenne es aber aus anderen Teams in denen ich für kurze Zeit in einer Stage gearbeitet habe.
 
 **Verbesserungspotenzial im Unternehmen**
-Was könnte man in meinem Unternehmen bezüglich dieses Themas verbessern?
+Noch zu wenig Therie um das genau sagen zu können.
 
 **Teamentscheid & Alternativen**
 Das Team hat sich für Springboot entschieden. Ich arbeite nicht damit, habe aber bereits in der Schule Berührungspunkte damit gehabt, weswegen ich damit einverstanden habe. Ich arbeite im Unternehmen mit Delphi und React, aber da vor Allem Delphi keiner der anderen Teammitgliedern kennt, ist es natürlich klar, dass wir diese Programmiersprache nicht verwenden. Als Alternative hätte ich noch Python gesehen, aber auch da haben andere Teammitgliedern keine Erfahrung mit.
@@ -90,9 +90,30 @@ Ich habe heute das erste Mal GitHub-Projects kennengelernt. Das hat mich ziemlic
 
 ## Woche 2
 
-### TT.MM.JJJJ – _Thema_
+### 27.11.2026 – DevOps-Kultur: CALMS und The Three Ways (T1)
 
+**Vorbehalte**
+CALMS und The Three Ways wirken irgendwie auf den ersten Blick sehr theoretisch. Als ich die Gemeinsamkeiten-Tabelle ausgefüllt habe, wurde mir klar, dass sie beide eigentlich etwa dasselbe beschreiben, nur aus einem anderen Blickwinkel. Etwas kritisch sehe ich nur, dass man mit CALMS zwar gut beschreiben kann, aber nicht objektiv, ob ein Team „DevOps kann“.
 
+**Gefühle gegenüber DevOps**
+Definitiv positiver als nach Woche 1. Die Fallstudie mit TechNova hat mir gezeigt, dass DevOps nicht nur eine CI/CD-Pipeline ist, weil das war irgendwie der erste Eindruck, sondern dass ohne diesen Kulturwandel die Pipeline nur die bestehenden Fehler automatisieren würde. Das macht das Thema für mich angenehmer. Wir verwenden ja bereits DevOps bei mir in der Firma, jedoch habe ich mich nie genau damit befasst, was es eigentlich genau alles ist. Für mich war das meistens einfach nur Pipeline mit automatisierten Tests usw.
+
+**Vergleich mit meinem Unternehmen**
+Wir arbeiten in der Firma mit Azure DevOps und nicht mit GitHub, was ich persönlich etwas angenehmer finde. Das Prinzip ist natürlich trotzdem ziemlich gleich. Wir haben auch erst seit neustem damit angefangen, richtig mit Pull Requests zu arbeiten. Zuvor haben wir das nicht gemacht, sondern haben einfach immer nur commited in den Main Branch. Ich hatte jetzt auch eine Aufgabe in der Firma, bei der ich eine neue Pipeline anlegen musste und da ist mir aufgefallen, dass es sehr viel einfacher war, wenn man auch die Theorie dahinter kennt. Anders gesagt, nicht einfacher die Pipeline aufzubauen, sondern zu verstehen weshalb man das macht. Vorher war für mich einfach eine Pipeline und nicht mehr.
+
+**Verbesserungspotenzial im Unternehmen**
+Sowas wie eine Art wiki wäre gut. Eine Möglichkeit um zu verstehen, weshalb wir im Unternehmen so arbeiten. Ein Wiki mit Anleitungen und Erklärungen wäre dabei hilfreich. Ich hatte zwar etwas Einführung zu dem Thema, aber nur praktisch, wie ich damit arbeiten muss, aber nicht wie das alles funktioniert und weshalb wir das wirklich machen,.
+
+**Teamentscheid & Alternativen**
+Ich habe die Vorlage für das Teamdokument erstellt und den Grossteil vom DevOps-Kultur-Dokument (T1) ausgefüllt (Theorie, Vergleich, Bewertung, Transfer). Im Transfer habe ich mich entschieden, Automation als grössten Handlungsbedarf zu setzen und nicht Culture. Das habe ich gemacht, weil eine Pipeline Releases sicherer macht und dadurch Konflikte wegnimmt. Ich bin mir aber nicht ganz sicher, ob das richtig ist. Die Theorie sagt, dass Culture das Fundament ist. Eine Alternative wäre gewesen, mit Culture und Sharing zu starten und erst danach zu automatisieren.
+Ausserdem habe ich ein fiktives, realistisches IT-Team statt meinen Lehrbetrieb als Transfer-Beispiel gewählt. Ein echtes Beispiel wäre persönlicher gewesen, aber ein fiktives Beispiel hat sich offener beschreiben lassen und da es bei mir in der Firma keinen spezifischen Fall gab.
+Bei der Aufgabenverteilung fiel mir auf, dass vieles bei mir lag und die Tabelle „Eigene Zuordnung“ von den nicht ausgefüllt wurde, obwohl ich es öfters gesagt habe und auch nochmal eine Mitteilung im Teams geschickt habe. Nächstes Mal sollten wir die Aufgaben auf dem Kanban-Board klarer aufteilen.
+
+**KI-Nutzung**
+Claude Code hat mir eine Vorlage für das Teamdokument (Abschnitte und Tabellen nach Aufgaben 1–5) erstellt und das fiktive, realistische Transfer-Beispiel vorgeschlagen. Die Vorlage die Claude erstellt hat, hatte Spalten, die wir nicht gebraucht haben (z. B. „Leitfrage“), und hat es als ein Online-Dokument erstellt, obwohl es natürlich gedacht als für Markdown im Repo. Die ganzen unnötigen Punkte im Dokument habe ich dann selbstständig entfernt und angepasst. Die Nutzung ist im KI-Nachweis in der Projektdokumentation festgehaltens.
+
+**Erkenntnis / Nächster Schritt**
+Bei DevOps ist als erstes die Zusammenarbeit am wichtigsten und erst danach die Werkzeuge. Nächstes mal müssen wir im Team die Aufgaben genauer aufteilen und jeweils das Kanban-Board auch aktiver nutzen, sodass alles übersichtlicher ist und jeder seine Aufgaben hat.
 
 ## Woche 3
 
