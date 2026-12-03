@@ -2,9 +2,11 @@
 
 **Name:** Levin Wiederkehr
 **Team:** Gruppe 1 - Flughafen und Flüge
+**Projektdokumentation:** [https://github.com/OriCat101/m324-flughafen/]
 
 > Dieses Lernjournal (D5) ist ein freiwilliges, persönliches Journal und fokussiert auf die **Reflexion**.
 > Fachliche Nachweise und der KI-Nachweis werden in der Projektdokumentation geführt (siehe Link oben).
+> Nicht jeder Eintrag muss alle Punkte der Vorlage abdecken – arbeitet man mehrere Tage am gleichen Thema, darf ein Eintrag auch kürzer sein.
 
 ---
 
@@ -50,6 +52,9 @@ Wofür hat sich das Team entschieden? Bin ich einverstanden? Welche Alternativen
 - Welche Vorschläge habe ich verworfen – und warum?
 - Welche Entscheidungen habe ich selbst getroffen?
 - Wie habe ich die Vorschläge geprüft? (Tests, Logs, Pipeline-Ausgaben, Reviews, Screenshots, Quellen)
+
+**Sonstiges** _(optional)_
+Weitere Gedanken, Feedback zum Modultag oder zur Lehrperson (Kritik oder Lob).
 
 **Erkenntnis / Nächster Schritt**
 Was nehme ich mit? Was mache ich nächstes Mal anders?
@@ -141,4 +146,17 @@ Ich habe heute das erste Mal GitHub-Projects kennengelernt. Das hat mich ziemlic
 
 ## Abschlussreflexion
 
+### Gesamtbild
+Wie hat sich das Modul insgesamt angefühlt? Was habe ich gelernt?
 
+### Entwicklung meiner Haltung zu DevOps
+Wie stand ich zu Beginn zu DevOps, wie heute? Woher kommt die Veränderung?
+
+### Fazit zur KI-Nutzung
+Wo war KI insgesamt hilfreich, wo nicht? Wie gehe ich künftig damit um?
+
+### Übertrag auf mein Unternehmen
+Was möchte ich in meinem Betrieb anstossen oder verändern?
+
+### Feedback zur Modulumsetzung und Lehrperson
+Kritikpunkte und Lob.
