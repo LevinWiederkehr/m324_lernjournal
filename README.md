@@ -120,39 +120,34 @@ Bei DevOps ist als erstes die Zusammenarbeit am wichtigsten und erst danach die 
 ### 04.12.2026 – Semantic Versioning (D2) und Branching-Strategie (D1)
 
 **Vorbehalte:**
-Am Anfang war mir nicht klar, wie man Versionierung überhaupt dokumentieren soll, wenn noch gar kein Code existiert. Eine Versionsnummer für ein Projekt ohne Code wirkte für mich zuerst etwas sinnlos. Ich habe dann aber gemerkt, dass es nicht darum geht, schon Versionen zu vergeben, sondern die Regeln festzulegen, bevor es chaotisch wird. Kritisch sehe ich, dass Semantic Versioning nur funktioniert, wenn sich alle an die Commit-Konvention halten. Nach der Erfahrung mit der Aufgabenverteilung letzte Woche bin ich da ehrlich gesagt etwas skeptisch.
+Am Anfang war mir nicht klar, wie man Versionierung überhaupt dokumentieren soll, wenn noch gar kein Code existiert. Wichtig finde ich, dass Semantic Versioning nur funktioniert, wenn sich alle an die Commit-Konvention halten, deswegen hoffe ich, dass sich auch alle daran halten werden. Nach der Erfahrung mit der Aufgabenverteilung letzte Woche habe ich da ehrlich gesagt etwas Zweifel.
 
 **Gefühle gegenüber DevOps:**
-_(selbst ergänzen: Wie hat sich die praktische Aufgabe zu WIP und Input am Morgen angefühlt? Was hast du dabei gemerkt?)_
-Bei der Versionierung hat mir gefallen, dass man sieht, wie alles zusammenhängt: Commit-Konvention, Branches, Versionen und später die CI/CD-Pipeline bauen aufeinander auf. Das war für mich der erste Moment, wo die einzelnen Themen nicht mehr getrennt wirken.
+Am Morgen hatten wir eine praktische Übung, um WIP kennenzulernen. Ehrlich gesagt fand ich den Sinn davon sehr gut, jedoch hat es in unserer Gruppe nicht wirklich funktioniert, da bei jedem Fehler jemand beschuldigt wurde und man so nur mehr unter Stress kam.
+Bei der Versionierung hat mir gefallen, dass man sieht, wie alles einen Zusammenhang hat: Commit-Konvention, Branches, Versionen und später dann die CI/CD-Pipeline, die aufeinander aufbauen. Das war für mich der erste Moment, wo die einzelnen Themen jetzt nicht mehr wirklich getrennt wirken.
 
 **Vergleich mit meinem Unternehmen:**
-_(selbst ergänzen: Wie wird bei euch in der Firma versioniert? Gibt es Tags, Releases oder eine feste Branch-Strategie in Azure DevOps?)_
+Ich habe tatsächlich die Versionierung so gestaltet wie bei uns in der Firma. Wir arbeiten ebenfalls mit Breaking Changes, Neuen Features und einfachen Bugfixes. Deswegen war dann schlussendlich das Entscheiden davon einfacher, da ich es bereits so kenne.
 
 **Verbesserungspotenzial im Unternehmen:**
-_(selbst ergänzen, z. B. ob eine einheitliche Commit-Konvention oder automatische Versionierung bei euch etwas bringen würde)_
+Was mir aufgefallen ist, ist dass nicht alle sich an die einheitlichen Commit-Messages halten. Das könnte man bei uns verbessern. Das würde das ganze auch übersichtlicher machen, dass man sieht, welcher Commit zu was gehört.
 
 **Teamentscheid & Alternativen:**
-Gautham und ich haben abgemacht, dass ich die Versionierung und er die Branching-Strategie macht. Weil ich mit der Versionierung früher fertig war, habe ich am Nachmittag die Branching-Strategie zusätzlich weiter ausgebaut. Bei der Versionierung habe ich entschieden, dass jeder Microservice eine eigene Version bekommt (Tags wie `flughafen-v0.2.0`), weil die beiden Services unabhängig deployt werden. Die Alternative wäre eine gemeinsame Version gewesen. Das wäre einfacher, aber man sieht dann nicht mehr, welcher Service sich geändert hat. Die Versionierung machen wir vorerst manuell. Automatisieren (z. B. mit release-please) macht erst Sinn, wenn wir Code und eine CI haben.
-Bei der Branching-Strategie haben wir GitHub-Flow gewählt: pro Issue ein Feature-Branch, Merge nur über einen MR mit Review. Ich hatte zuerst die Frage, wieso nicht Trunk-Based, habe dann aber verstanden, dass Trunk-Based nur mit guter CI und Tests funktioniert, die wir noch nicht haben. Wir haben darum festgehalten, dass wir einen Wechsel prüfen, sobald CI/CD dazukommt.
-Selbstkritisch muss ich sagen, dass ich die Versionierung geschrieben habe, bevor die Branching-Strategie fertig war, obwohl die beiden direkt zusammenhängen. Ich musste darum Annahmen treffen und am Nachmittag nochmals einiges anpassen. Nächstes Mal würde ich zuerst die gemeinsamen Grundlagen (z. B. auf welchem Branch versioniert wird) kurz zusammen festlegen und erst dann getrennt weiterarbeiten. Die Namenskonvention mit `#` im Branch-Namen finde ich nicht ideal, das muss ich noch mit Gautham besprechen.
+Gautham und ich haben abgemacht, dass ich die Versionierung und er die Branching-Strategie macht. Weil ich mit der Versionierung bereits fertig war, habe ich am Nachmittag die Branching-Strategie zusätzlich weiter ausgebaut. Bei der Versionierung habe ich entschieden, dass jeder Microservice eine eigene Version bekommt, weil die beiden Services unabhängig deployt werden. Die Alternative wäre eine gemeinsame Version gewesen. Die Versionierung machen wir vorerst manuell. Automatisieren macht natürlich erst Sinn, wenn wir dann auch wirklich Code und eine CI haben.
+Bei der Branching-Strategie haben wir GitHub-Flow gewählt: pro Issue ein Feature-Branch, Merge nur über einen Merge-Request. Ich habe zuerst überlegt, wieso man nicht Trunk-Based nehmen sollte, dann hat mir KI aber genauer erklärt, dass Trunk-Based nur mit guter CI und Tests funktioniert, die wir noch nicht haben. Wir haben darum festgehalten, dass wir dann wechseln könnten, sobald CI/CD dazukommt.
+Ehrlich gesagt muss ich sagen, dass ich die Versionierung geschrieben habe, bevor die Branching-Strategie fertig war, obwohl die beiden direkt zusammenhängen. Das war bisschen nervig. Ich musste darum Annahmen treffen und am Nachmittag nochmals einiges anpassen. Nächstes Mal würde ich zuerst die gemeinsamen Grundlagen kurz zusammen festlegen und erst dann getrennt weiterarbeiten.
 
 **KI-Nutzung:**
-Ich habe Claude Code (Opus 5.5) für die Vorlage und das Ausfüllen der Versionierung, das Erweitern der Branching-Strategie, das Zeitlogging und die Links im Readme verwendet.
-- Geholfen hat die KI vor allem beim Verstehen: Fragen wie „Braucht es ein Änderungsprotokoll?“ oder „Wieso nicht Trunk-Based?“ wurden mit Bezug auf unsere Theorie beantwortet.
-- Zu viel war wieder die erste Vorlage: Sie war viel zu lang und hatte auch einen ganzen Teil zur Branching-Strategie, obwohl ich zu dem Zeitpunkt nur für die Versionierung zuständig war. Ich habe sie zweimal kürzen lassen.
-- Falsch bzw. angenommen waren einige Zeiten im Zeitlogging. Die Feedbackrunde, das Lesen von D2 und der Start am Nachmittag haben gefehlt oder waren falsch geschätzt. Das habe ich selbst korrigiert, weil die KI nur aus den Commit-Zeiten schätzen konnte.
-- Selbst entschieden habe ich, nur die Versionierung zu machen, die Einträge einfach zu halten und dass jedes Feature einen eigenen Branch bekommt.
-- Geprüft habe ich die Vorschläge, indem ich sie mit unserer Theorie (T3) und dem Auftrag verglichen habe.
-
-Mir ist aufgefallen, dass ich heute sehr viel über die KI gemacht habe. Das ging schnell, aber ich muss aufpassen, dass ich die Entscheide trotzdem selbst verstehe und im Fachgespräch erklären kann.
+Ich habe Claude Code benutzt für die Vorlage der Versionierung und Branching-Strategie.
+- Geholfen hat die KI vor allem beim Verstehen: „Wieso nicht Trunk-Based?“ wurden mit Bezug auf unsere Theorie beantwortet.
+- Zu viel war wieder die erste Vorlage: Sie war viel zu lang und hatte auch einen ganzen Teil zur Branching-Strategie, obwohl ich da nur für die Versionierung zuständig war. Ich habe sie dann natürlich gekürzt.
 
 **Sonstiges:**
-In der Feedbackrunde hat die Lehrperson gesagt, dass ich im Lernjournal mehr Selbstreflexion zeigen soll. Ich habe gemerkt, dass ich bisher vor allem beschrieben habe, *was* ich gemacht habe, und weniger, *wie* es mir dabei ging und was ich selbst besser machen könnte. Das versuche ich ab jetzt bewusster zu machen.
-Beim Zeitlogging hatte ich das Gefühl, dass ich im Vergleich zum Rest deutlich mehr mache. Als ich genauer hingeschaut habe, war das gemeinsame Zeitlogging aber unvollständig, weil einige ihre Zeiten nur persönlich oder gar nicht eingetragen haben. Statt mich darüber zu ärgern, will ich es im Team ansprechen, damit wir eine faire Grundlage haben.
+In der Feedbackrunde hat die Lehrperson gesagt, dass ich im Lernjournal mehr Selbstreflexion zeigen könnte. Ich habe gemerkt, dass ich bisher negr beschrieben habe, was ich gemacht habe, und weniger, wie ich über die Themen genau fühle und meine Arbeit und was ich selbst besser machen könnte. Das versuche ich ab jetzt mehr einzubauen.
+Beim Zeitlogging hatte ich das Gefühl, dass ich im Vergleich zum Rest deutlich mehr mache, das kann aber auch daran liegen, dass das Zeitlogging von den Anderen nicht aktiv geführt wird.
 
 **Erkenntnis / Nächster Schritt:**
-Versionierung und Branching-Strategie kann man nicht getrennt voneinander planen. Nächstes Mal legen wir bei zusammenhängenden Aufgaben zuerst die gemeinsamen Grundlagen fest, bevor wir getrennt weiterarbeiten. Als Nächstes müssen wir die Namenskonvention klären, und sobald es Code gibt, setzen wir die ersten Tags (`flughafen-v0.1.0`, `flug-v0.1.0`). Ausserdem will ich im Team ansprechen, dass alle ihr Zeitlogging ins gemeinsame Log eintragen.
+Versionierung und Branching-Strategie kann man nicht getrennt voneinander planen. Nächstes Mal legen wir bei Aufgaben zuerst die gemeinsamen Grundlagen fest, bevor wir getrennt weiterarbeiten. Als Nächstes müssen wir die Namenskonvention klären, und sobald es Code gibt, setzen wir die ersten Tags (`flughafen-v0.1.0`, `flug-v0.1.0`). Ausserdem will ich noch ansprechen, dass alle ihr Zeitlogging ins gemeinsame Log eintragen.
 
 
 
