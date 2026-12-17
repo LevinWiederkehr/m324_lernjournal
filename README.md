@@ -115,6 +115,7 @@ Claude Code hat mir eine Vorlage für das Teamdokument (Abschnitte und Tabellen 
 **Erkenntnis / Nächster Schritt:**
 Bei DevOps ist als erstes die Zusammenarbeit am wichtigsten und erst danach die Werkzeuge. Nächstes mal müssen wir im Team die Aufgaben genauer aufteilen und jeweils das Kanban-Board auch aktiver nutzen, sodass alles übersichtlicher ist und jeder seine Aufgaben hat.
 
+
 ## Woche 3
 
 ### 04.12.2026 – Semantic Versioning (D2) und Branching-Strategie (D1)
@@ -150,11 +151,41 @@ Beim Zeitlogging hatte ich das Gefühl, dass ich im Vergleich zum Rest deutlich 
 Versionierung und Branching-Strategie kann man nicht getrennt voneinander planen. Nächstes Mal legen wir bei Aufgaben zuerst die gemeinsamen Grundlagen fest, bevor wir getrennt weiterarbeiten. Als Nächstes müssen wir die Namenskonvention klären, und sobald es Code gibt, setzen wir die ersten Tags (`flughafen-v0.1.0`, `flug-v0.1.0`). Ausserdem will ich noch ansprechen, dass alle ihr Zeitlogging ins gemeinsame Log eintragen.
 
 
-
 ## Woche 4
 
-### TT.MM.JJJJ – _Thema_
+### 11.12.2026 – Start P2: User Stories verstehen und Datenbanken planen
 
+**Vorbehalte:**
+Beim Lesen von P2 war ich am Anfang verwirrt. Der Auftrag klingt so, als hätten wir schon Code oder ein Projekt bekommen, das wir noch erweitern müssen. Erst als ich im Repo der Lehrperson nachgeschaut habe, wurde klar, dass mit „das Projekt“ die User Stories gemeint sind und wir den Code komplett selbst schreiben. Schwierigkeiten sehe ich dabei, dass jetzt viel auf einmal kommt.
+
+**Gefühle gegenüber DevOps:**
+Ich bin froh, dass es jetzt auch endlich ans Programmieren geht. Ich bin gespannt, den ganzen Prozess, mit den Strategien in Aktion zu sehen und wie gut das funktionieren wird.
+Genau deswegen habe ich jetzt gemerkt, dass die Dokumente aus den letzten Wochen jetzt Sinn ergeben. Die Branching-Strategie und die Versionierung waren bisher nur Theorie, jetzt müssen wir sie wirklich anwenden.
+
+**Vergleich mit meinem Unternehmen:**
+Wir haben in der Firma ein Datenbank-System für alles. Der läuft einfach separat auf einem Server. Ehrlich gesagt habe ich bisher noch nicht gesehen, wie dieser genau aufgebaut ist.
+Wir arbeiten in der Firma ja mit Azure DevOps und ich finde das deutlich angenehmer als GitHub, wenns ums Thema User Stories usw geht. Bei uns gibt es ein EPIC, dann jeweils User Stories und Bugs dazu und dazu jeweils einzelne Tasks. In Github verwirrt mich der Aufbau ein bisschen, ich komme aber ganz klar damit.
+
+**Verbesserungspotenzial im Unternehmen:**
+Unser Team ist bereits dabei, bei unserem Produkt, eine neue Middleware einzubauen. Das finde ich wichtig und ist ein guter Schritt. Dies bezüglich wäre ich gerne mehr dabei und würde auch daran mehr direkt mitarbeiten wollen. Das ist aber eher ein persönlicher Wunsch, als eine Verbesserung.
+
+**Teamentscheid & Alternativen:**
+Am Morgen haben wir im Team den Projektstand besprochen. Danach habe ich Albaraa geholfen, den Stoff von letzter Woche (Branching-Strategie, Versionierung) nachzuholen, weil er krank war. Das Erklären hat mir selbst geholfen, weil ich gemerkt habe, was ichwirklich verstanden habe und wo ich noch unsicher bin.
+Für die Datenbanken haben wir entschieden, dass jeder Microservice seinen eigenen Postgres-Container bekommt. Die Alternative wäre eine gemeinsame Datenbank gewesen. Das wäre laut Auftrag sogar erlaubt, aber mit getrennten Containern ist klarer, dass der Flug-Service die Flughafendaten über den Endpoint holen muss und nicht direkt aus der Datenbank. Albaraa und ich übernehmen zusammen diesen Auftrag.
+Die Feature-Branches erstelle ich bewusst noch nicht. Zuerst muss das Grundgerüst (Datenbanken, zwei leere Spring-Boot-Projekte) im main sein. Sonst baut jeder in seinem Branch ein eigenes Setup und haben dann später Konflikte beim Mergen.
+
+**KI-Nutzung:**
+Ich habe Claude Code (Opus 5.5) verwendet, um den Auftrag P2 zu verstehen und das Datenbank-Setup zu planen.
+- Geholfen hat die KI beim Verstehen des Auftrags. Sie hat P2 mit P1 und D3 verglichen und gezeigt, dass es keinen vorgegebenen Code gibt.
+- Beim Zeitlogging hat die KI die Zeiten grob anhand meiner Commits geschätzt. Ausserdem hat sie gesagt, dass ich Feature-Branches geplant habe, obwohl ich sie noch gar nicht erstellt habe. Das habe ich korrigiert.
+- Selbst entschieden habe ich, zuerst die Datenbanken aufzusetzen und erst danach die Branches für die User Stories zu erstellen.
+
+**Sonstiges:**
+In der Besprechung mit der Lehrperson haben wir Feedback zur letzten Woche bekommen.
+Wir haben uns gemeinsam mit dem Lehrer das Bewertungsformular angeschaut, wie das aufgebaut ist und wie die Bewertung genau funktioniert.
+
+**Erkenntnis / Nächster Schritt:**
+Bevor ich einen Auftrag anfange, lese ich die Unterlagen auch im Lehrer-Repo genau und nicht nur den Auftrag allein. Nächste Woche setzen Albaraa und ich die Datenbanken auf. Danach erstellen wir die Feature-Branches für die User Stories. Ausserdem will ich im Team ebenfalls nochmal ansprechen, dass alle ihr Zeitlogging eintragen sollen.
 
 
 ## Woche 5
@@ -162,11 +193,9 @@ Versionierung und Branching-Strategie kann man nicht getrennt voneinander planen
 ### TT.MM.JJJJ – _Thema_
 
 
-
 ## Woche 6
 
 ### TT.MM.JJJJ – _Thema_
-
 
 
 ## Woche 7
@@ -174,11 +203,9 @@ Versionierung und Branching-Strategie kann man nicht getrennt voneinander planen
 ### TT.MM.JJJJ – _Thema_
 
 
-
 ## Woche 8
 
 ### TT.MM.JJJJ – _Thema_
-
 
 
 ## Woche 9
@@ -186,11 +213,9 @@ Versionierung und Branching-Strategie kann man nicht getrennt voneinander planen
 ### TT.MM.JJJJ – _Thema_
 
 
-
 ## Woche 10
 
 ### TT.MM.JJJJ – _Thema_
-
 
 
 ---
